@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventory Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Inventory</h1>
+    <table id="inventory-table">
+        <thead>
+            <tr>
+                <th>Part</th>
+                <th>Description</th>
+                <th>Qty</th>
+                <th>Location1</th>
+                <th>Location2</th>
+                <th>Location3</th>
+                <th>LPS</th>
+                <th>CHN</th>
+                <th>TYP</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- Inventory data will be loaded here by JavaScript -->
+        </tbody>
+    </table>
+
+    <h2 id="form-title">Add New Item</h2>
+    <form id="add-item-form">
+        <div>
+            <label for="part">Part:</label>
+            <input type="text" id="part" name="part" required>
+        </div>
+        <div>
+            <label for="description">Description:</label>
+            <input type="text" id="description" name="description" required>
+        </div>
+        <div>
+            <label for="qty">Qty:</label>
+            <input type="number" id="qty" name="qty" required>
+        </div>
+        <div>
+            <label for="location1">Location 1:</label>
+            <input type="text" id="location1" name="location1">
+        </div>
+        <div>
+            <label for="location2">Location 2:</label>
+            <input type="text" id="location2" name="location2">
+        </div>
+        <div>
+            <label for="location3">Location 3:</label>
+            <input type="text" id="location3" name="location3">
+        </div>
+        <div>
+            <label for="lps">LPS:</label>
+            <input type="text" id="lps" name="lps">
+        </div>
+        <div>
+            <label for="chn">CHN:</label>
+            <input type="text" id="chn" name="chn">
+        </div>
+        <div>
+            <label for="typ">TYP:</label>
+            <input type="text" id="typ" name="typ">
+        </div>
+        <button type="submit">Add Item</button>
+    </form>
+
+    <script src="script.js"></script>
+</body>
+</html>
